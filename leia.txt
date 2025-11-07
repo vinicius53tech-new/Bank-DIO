@@ -1,0 +1,7 @@
+**Iniciando o Node** gerando o package.json = npm install --y
+
+**Instalando typescript** em desevolvimento = npm i -D typescript
+
+**Instalando typescript 2** em desevolvimento = npm i -D ts-node-dev
+
+**Iniciando o typescript** npx tsc --init
